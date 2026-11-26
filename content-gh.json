@@ -1707,15 +1707,15 @@
       "resources": [
         {
           "label": "Virtual Robot plugin (.zip: VirtualRobot.gha + VirtualRobotAPI.dll)",
-          "url": "resources/kuka-fabrication-script/VirtualRobot-plugin.zip"
+          "url": "VirtualRobot-plugin.zip"
         },
         {
           "label": "Rhino setup file: FabSheet_tutorial.3dm",
-          "url": "resources/kuka-fabrication-script/FabSheet_tutorial.3dm"
+          "url": "FabSheet_tutorial.3dm"
         },
         {
           "label": "Grasshopper script: FabSheet_tutorial.gh",
-          "url": "resources/kuka-fabrication-script/FabSheet_tutorial.gh"
+          "url": "FabSheet_tutorial.gh"
         }
       ],
       "contributor": {
