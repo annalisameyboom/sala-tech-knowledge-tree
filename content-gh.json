@@ -1682,6 +1682,62 @@
           "order": 1
         }
       ]
+    },
+    {
+      "id": "robo-kuka-fab-script",
+      "title": "3.1 KUKA Fabrication Script Tutorial",
+      "category": "fabrication",
+      "software": [
+        "Rhino",
+        "Grasshopper",
+        "KUKA",
+        "Virtual Robot"
+      ],
+      "level": "intermediate",
+      "format": "video",
+      "duration": "tbd",
+      "summary": "Set up a KUKA fabrication script in Grasshopper with the Virtual Robot plugin, using the sample Rhino setup file and Grasshopper definition.",
+      "steps": [
+        {
+          "type": "video",
+          "title": "KUKA Fabrication Script Tutorial",
+          "url": "https://youtu.be/HaCjk0BZOTE"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Virtual Robot plugin (.zip: VirtualRobot.gha + VirtualRobotAPI.dll)",
+          "url": "resources/kuka-fabrication-script/VirtualRobot-plugin.zip"
+        },
+        {
+          "label": "Rhino setup file: FabSheet_tutorial.3dm",
+          "url": "resources/kuka-fabrication-script/FabSheet_tutorial.3dm"
+        },
+        {
+          "label": "Grasshopper script: FabSheet_tutorial.gh",
+          "url": "resources/kuka-fabrication-script/FabSheet_tutorial.gh"
+        }
+      ],
+      "contributor": {
+        "name": "A. Meyboom",
+        "role": "UBC SALA"
+      },
+      "prerequisites": [
+        "gh-7-3"
+      ],
+      "tags": [],
+      "status": "in_review",
+      "verifiedBy": "",
+      "updated": "2026-11",
+      "chapter": 3,
+      "order": 1,
+      "treeMemberships": [
+        {
+          "tree": "robotics",
+          "chapter": 3,
+          "order": 1
+        }
+      ]
     }
   ],
   "courses": [
@@ -1736,7 +1792,8 @@
         "gh-8-5",
         "robo-script-export",
         "robo-turn-on-robot",
-        "robo-script-import"
+        "robo-script-import",
+        "robo-kuka-fab-script"
       ]
     }
   ],
